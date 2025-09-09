@@ -1,0 +1,50 @@
+/* tag de comentario */
+/* podemos selecionar uma tag pelo nome, pelo id(identificador) usando a "#" */
+body{
+    background-color: rgb(0, 43, 56);
+    background-image: url("https://www.papeldeparede.etc.br/fotos/wp-content/uploads/Lobo6.jpg");
+    background-size: 100%;
+}
+p{
+    color: red
+}
+/* sempre que usar o id, usar "#" no inicio  */
+#primeiro{
+color: aqua;
+}
+/* quando formos definir uma tag pela classe usamos "." ao invés de "#" */
+.titulo{
+    /* "underline"=add um sublinhado ao texto */
+    text-decoration: underline;
+    font-size: 32px;
+    /* font-size=trocar tamanho da fonte (px,rem=medidas) */
+    font-family: Arial, Helvetica, sans-serif;
+    /* font-family=seleciona familia da fonte */
+    font-weight: 400;
+    /* font-weight=altera o nivel de negrito da fonte */
+}
+img{
+    height: 20%;width: 20%;
+    /* height altera altura, width altera a largura da imagem */
+}
+ul{
+    /* list style, tirar pontos da lista */
+    list-style: none;
+    display: flex;
+   li{
+    padding: 10px;
+    /* espaçamento entre eles */
+    border-radius: 10px;
+    /* altera o arredondamento dos itens; */
+    background-color:  rgb(151, 9, 9);
+    /* cor do fundo nos itens */
+    gap: 10px;
+    /* cria espaçamento entre os itens */
+
+    a{
+        /* alterar cor da fonte da lista */
+        color: aqua;
+        text-decoration: none;
+    }
+   }
+}
