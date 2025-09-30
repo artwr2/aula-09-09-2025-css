@@ -2,15 +2,15 @@
 /* podemos selecionar uma tag pelo nome, pelo id(identificador) usando a "#" */
 body{
     background-color: rgb(0, 43, 56);
-    background-image: url("https://www.papeldeparede.etc.br/fotos/wp-content/uploads/Lobo6.jpg");
+    background-image: url("https://previews.123rf.com/images/annagolant/annagolant1802/annagolant180202634/96074594-gray-white-blurred-background-smooth-gradient-texture-color-vector-illustration-pale-light.jpg");
     background-size: 100%;
 }
 p{
-    color: red
+    color: rgb(0, 0, 0)
 }
 /* sempre que usar o id, usar "#" no inicio  */
 #primeiro{
-color: aqua;
+color: rgb(0, 0, 0);
 }
 /* quando formos definir uma tag pela classe usamos "." ao invés de "#" */
 .titulo{
@@ -36,14 +36,14 @@ ul{
     /* espaçamento entre eles */
     border-radius: 10px;
     /* altera o arredondamento dos itens; */
-    background-color:  rgb(151, 9, 9);
+    background-color:  rgb(255, 255, 255);
     /* cor do fundo nos itens */
     gap: 10px;
     /* cria espaçamento entre os itens */
 
     a{
         /* alterar cor da fonte da lista */
-        color: aqua;
+        color: rgb(0, 0, 0);
         text-decoration: none;
     }
    }
